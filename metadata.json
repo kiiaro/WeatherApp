@@ -1,0 +1,6 @@
+{
+  "name": "Clima e Temporal",
+  "description": "Aplicativo de previsão do tempo e clima em tempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
